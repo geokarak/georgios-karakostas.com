@@ -15,37 +15,37 @@
         {% set on_about = output_file == 'index.html' or (page and page.slug == 'about') %}
         {% set on_blog = (page and page.slug == 'blog') or (article and article.category == 'blog') %}
         {% set on_photography = (page and (page.template == 'gallery' or page.slug == 'photography')) or (article and article.category != 'blog') %}
-        <header class="container nu site-header">
-            <nav class="primary-nav" aria-label="Primary navigation">
-                <ul class="nav-inline">
-                    <li>
-                        <a href="{{ SITEURL }}/"
-                           {% if on_about %}class="active"{% endif %}>About</a>
-                    </li>
-                    <li>
-                        <a href="{{ SITEURL }}/blog/"
-                           {% if on_blog %}class="active"{% endif %}>Blog</a>
-                    </li>
-                    <li>
-                        <a href="{{ SITEURL }}/photography/"
-                           {% if on_photography %}class="active"{% endif %}>Photography</a>
-                    </li>
-                </ul>
-                <details class="nav-menu">
-                    <summary>Menu</summary>
-                    <ul class="nav-list">
-                        <li><a href="{{ SITEURL }}/">About</a></li>
-                        <li><a href="{{ SITEURL }}/blog/">Blog</a></li>
-                        <li><a href="{{ SITEURL }}/photography/">Photography</a></li>
+        <header class="site-header">
+            <div class="container nu site-header-inner">
+                <nav class="primary-nav" aria-label="Primary navigation">
+                    <ul class="nav-inline">
+                        <li>
+                            <a href="{{ SITEURL }}/"
+                               {% if on_about %}class="active"{% endif %}>About</a>
+                        </li>
+                        <li>
+                            <a href="{{ SITEURL }}/blog/"
+                               {% if on_blog %}class="active"{% endif %}>Blog</a>
+                        </li>
+                        <li>
+                            <a href="{{ SITEURL }}/photography/"
+                               {% if on_photography %}class="active"{% endif %}>Photography</a>
+                        </li>
                     </ul>
-                </details>
-            </nav>
+                    <details class="nav-menu">
+                        <summary>Menu</summary>
+                        <ul class="nav-list">
+                            <li><a href="{{ SITEURL }}/">About</a></li>
+                            <li><a href="{{ SITEURL }}/blog/">Blog</a></li>
+                            <li><a href="{{ SITEURL }}/photography/">Photography</a></li>
+                        </ul>
+                    </details>
+                </nav>
+            </div>
         </header>
-        <div class="separator">
-            <main class="container vertical-spacing no-top main-content">
-                {% block content %}{% endblock %}
-            </main>
-        </div>
+        <main class="container vertical-spacing no-top main-content">
+            {% block content %}{% endblock %}
+        </main>
         <footer class="container nu no-top">
             {% include "footer.html" %}
         </footer>

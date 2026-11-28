@@ -94,6 +94,14 @@ def test_article_template_skips_mathjax_without_inline_tex():
     assert "tex-chtml.js" not in rendered
 
 
+def test_base_template_keeps_primary_navigation_in_sticky_header():
+    rendered = render_article("<p>Article</p>")
+
+    assert '<header class="site-header">' in rendered
+    assert 'class="container nu site-header-inner"' in rendered
+    assert 'aria-label="Primary navigation"' in rendered
+
+
 def test_gallery_template_uses_local_glightbox_assets():
     rendered = render_gallery_page()
 
