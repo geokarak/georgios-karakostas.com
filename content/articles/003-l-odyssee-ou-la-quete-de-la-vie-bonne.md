@@ -38,7 +38,7 @@ Dans la mythologie grecque, cette union a une portée immense : Thétis est une 
 
 ### La discorde au coeur du désir
 
-Les Grecs avaient vu, dans cette scène, quelque chose de très profond. La discorde ne naît pas toujours de la haine nue ; elle surgit aussi du désir comparé, de la rivalité et de la jalousie, c'est-à-dire, là même où il y a de l'attachement. La discorde ne s’installe donc pas seulement là où les êtres se détestent, mais aussi là où ils se désirent et s’estiment. On ne se dispute en effet jamais autant qu'avec les gens qu'on aime le plus : c'est là que les querelles vont le plus vite, deviennent les plus intenses et souvent les plus violentes. Il y a, dans cette logique, une proximité profonde entre Éris, la discorde, et Éros, l'amour, presque comme les deux faces d'une même médaille.
+Les Grecs avaient vu, dans cette scène, quelque chose de très profond. La discorde ne naît pas toujours de la haine nue ; elle surgit aussi du désir comparé, de la rivalité et de la jalousie, c'est-à-dire là même où il y a de l'attachement. La discorde ne s’installe donc pas seulement là où les êtres se détestent, mais aussi là où ils se désirent et s’estiment. On ne se dispute en effet jamais autant qu'avec les gens qu'on aime le plus : c'est là que les querelles vont le plus vite, deviennent les plus intenses et souvent les plus violentes. Il y a, dans cette logique, une proximité profonde entre Éris, la discorde, et Éros, l'amour, presque comme les deux faces d'une même médaille.
 
 Cette structure mythique se retrouvera plus tard dans de nombreux contes de fées de la tradition occidentale. Un exemple bien connu est celui de **La Belle au bois dormant** : la méchante sorcière exclue de la fête revient pour transformer son exclusion en malédiction.
 
@@ -199,7 +199,7 @@ Le passé nous tire en arrière. Il peut prendre la forme de la nostalgie du bon
 
 ### L'illusion du futur
 
-Le futur, lui, nous tire en avant. On se dit que la vie commencera plus tard, quand les conditions seront réunies, quand on aura changé quelque chose à sa situation, à son physique, à son travail, à ses relations, à son statut, de voiture, de coiffure, de chaussures, d'amis, de mari ou de femme. On reporte ainsi sans cesse la possibilité de vivre au nom d'un demain toujours promis.
+Le futur, lui, nous tire en avant. On se dit que la vie commencera plus tard, quand les conditions seront réunies, quand on aura changé quelque chose à sa situation, à son physique, à son travail ou à ses relations, ou changé de statut, de voiture, de coiffure, de chaussures, d'amis, de mari ou de femme. On reporte ainsi sans cesse la possibilité de vivre au nom d'un demain toujours promis.
 
 Dans les deux cas, le passé et le futur nous font manquer de vivre. Or le présent est la seule dimension réelle du temps : le passé n'est plus, le futur n'est pas encore ; ce sont, au sens fort, des figures du néant. Seul le présent est, comme le rappelle le fameux *carpe diem* d'Horace : saisis le présent, vis au présent.
 

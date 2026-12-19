@@ -14,4 +14,4 @@ Yet rather than giving in to despair, some artists responded with what François
 
 <div style="text-align: center; margin: 1rem 0;">✦</div>
 
-AI may become for us what photography once was for painting: a competitor that compels reinvention. The important question is whether this competition will diminish us, or whether it will provoke *un essor de l'esprit* - "an upsurge of the mind". One that pushes us to cultivate the uniquely human part of intelligence, the part that does not compete with machines.
+AI may become for us what photography once was for painting: a competitor that compels reinvention. The important question is whether this competition will diminish us, or whether it will provoke *un essor de l'esprit* - "an upsurge of the mind", one that pushes us to cultivate the uniquely human part of intelligence, the part that does not compete with machines.
